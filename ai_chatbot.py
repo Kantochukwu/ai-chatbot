@@ -8,7 +8,8 @@ from groq import Groq
 load_dotenv()
 
 # Get API key from .env
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+# GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
 
 # ── Page config ───────────────────────────────────────────────────────────────
 
